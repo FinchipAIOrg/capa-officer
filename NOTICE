@@ -1,0 +1,13 @@
+Upstream attribution
+
+Project: claude-skills
+Author: Alireza Rezvani
+Source: https://github.com/alirezarezvani/claude-skills
+Source path: ra-qm-team/skills/capa-officer
+Imported revision: aa8d778811a557a2c28ccadda4cf3d0bd028a4cc
+Imported on: 2026-07-28
+
+The skill was imported from the upstream project and then minimally corrected
+for Codex schema compatibility and deterministic execution. See ATTRIBUTION.md
+for the exact change list.
+The repository-level MIT License is included in LICENSE.
